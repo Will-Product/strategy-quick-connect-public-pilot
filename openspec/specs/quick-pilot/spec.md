@@ -1,0 +1,14 @@
+# Quick Connect pilot
+
+## Purpose
+
+Verify manual imports from a public sandbox.
+
+## Requirements
+
+### Requirement: Display the draft label
+The pilot SHALL display a draft label on draft items.
+
+#### Scenario: Open a draft
+- **WHEN** a reviewer opens a draft item
+- **THEN** the item shows Draft
